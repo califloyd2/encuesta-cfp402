@@ -19,9 +19,12 @@ Al terminar, los datos se envían por `POST` a una Web App de Google Apps Script
 
 ```
 .
-├── index.html          # la encuesta completa (HTML + CSS + JS)
-└── assets/
-    └── logo-cfp.png    # escudo del CFP 402
+├── index.html              # la encuesta completa (HTML + CSS + JS)
+├── assets/
+│   └── logo-cfp.png        # escudo del CFP 402
+└── apps-script/
+    ├── Codigo.gs           # guarda en Sheets y manda el correo
+    └── PASO-A-PASO.md      # cómo crear la planilla y publicar la Web App
 ```
 
 ## Configuración
