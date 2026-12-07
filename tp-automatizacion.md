@@ -34,9 +34,9 @@ En una segunda etapa se podría sumar un **chatbot de Instagram** para responder
 
 ### 3. Herramienta elegida
 
-Se eligió **Google Apps Script con Gmail**, dentro de la misma cuenta de Google donde vive la planilla.
+Se eligió **Google Apps Script con Gmail** como herramienta de automatización y **Gemini** como herramienta de IA asociada, todo dentro de la misma cuenta de Google donde vive la planilla.
 
-Apps Script es la herramienta de automatización: recibe el envío del formulario mediante la función `doPost()`, interpreta los datos, escribe en Google Sheets y dispara el correo con `MailApp.sendEmail()`. Gmail es el canal de salida. Todo funciona sin servidor propio, sin costo y sin que el alumno tenga que instalar nada.
+Apps Script es el motor: recibe el envío del formulario mediante la función `doPost()`, interpreta los datos, escribe en Google Sheets y dispara el correo con `MailApp.sendEmail()`. Gmail es el canal de salida y Gemini es la IA que, en la versión final, redacta el texto de cada correo. Todo funciona sin servidor propio, sin costo y sin que el alumno tenga que instalar nada.
 
 **Por qué esta herramienta:**
 
