@@ -55,27 +55,11 @@ Sobre el componente de IA: la versión implementada arma el correo con una **pla
 
 ### 4. Beneficios y desafíos
 
-**Beneficios**
+**Beneficios:** la respuesta es inmediata y sin trabajo manual; cada persona recibe información de los cursos que eligió; queda registro de los envíos y datos útiles sobre qué cursos y turnos tienen más demanda; y todo se resuelve con herramientas que el CFP ya tiene, sin costo adicional.
 
-- **Respuesta inmediata:** el correo sale en el momento, incluso fuera del horario del CFP.
-- **Cero trabajo manual:** nadie tiene que copiar correos de la planilla.
-- **Trazabilidad:** cada fila indica si el mail se envió, así se detectan fallas.
-- **Mejor experiencia:** la persona siente que su respuesta fue recibida y recibe información de los cursos que eligió.
-- **Datos para decidir:** la planilla muestra qué cursos y turnos tienen más interés, información que antes no existía.
-- **Bajo costo y escalable:** funciona con las herramientas que el CFP ya tiene y se puede repetir en cada inscripción.
+**Desafíos:** la puesta en marcha requiere autorizar el script y publicar la Web App; el correo sale desde la cuenta que autoriza, con un límite diario de envíos; el contenido debe mantenerse actualizado para no prometer fechas o cursos que cambian; y hay que cuidar el consentimiento y el uso de los datos personales.
 
-**Desafíos**
-
-- **Configuración inicial:** hay que crear la planilla, autorizar el script, publicarlo como Web App y conectar la URL. Son pasos técnicos que requieren acompañamiento.
-- **Identidad del remitente:** el correo sale desde la cuenta que autoriza el script. Si no es la cuenta institucional, conviene aclararlo o usar un `replyTo` correcto.
-- **Cuota y spam:** una cuenta común tiene un límite diario de envíos y los primeros correos pueden caer en spam. Hay que cuidar el asunto, el contenido y la frecuencia.
-- **Contenido actualizado:** la automatización no piensa por sí sola. Si cambian los cursos, los horarios o la sede, hay que actualizar el texto para no prometer algo que no se cumple.
-- **Privacidad:** se reciben correos y teléfonos. El consentimiento tiene que ser claro y la planilla no debería quedar abierta a cualquiera sin necesidad.
-- **Mantenimiento:** si se modifica el código, hay que volver a implementar una nueva versión de la Web App; guardar no alcanza.
-
-**Conclusión**
-
-La encuesta ya captaba el interés, pero el circuito quedaba abierto. Con Apps Script y Gmail se cerró sin costo y sin agregar complejidad: el dato entra, se guarda y la persona recibe respuesta en el momento. El desafío principal no es técnico sino de gestión: mantener la información actualizada, cuidar la privacidad y sostener el envío dentro de los límites de la cuenta. La IA generativa aparece como una mejora posible para personalizar los correos, pero el valor principal está en haber automatizado un proceso que antes dependía de trabajo manual.
+**Conclusión:** la automatización cierra el circuito de la encuesta sin costo ni complejidad técnica. El desafío principal es de gestión: mantener la información al día y sostener los envíos dentro de los límites de la cuenta. La IA generativa puede sumarse después para personalizar los correos, pero el valor central está en haber eliminado el trabajo manual.
 
 ---
 
