@@ -24,14 +24,14 @@ La web ya está publicada. Falta el backend: una planilla nueva, el script que g
 ```js
 const SHEET_NAME = 'Respuestas';
 const FROM_NAME  = 'CFP 402 Luján';
-const REPLY_TO   = 'cfp402lujan@gmail.com';
+const REPLY_TO   = 'juanfelpeto@abc.gob.ar';
 ```
 
 4. Guardá con `Ctrl+S`.
 
 ## 4. Autorizar y probar el correo
 
-1. En `probarCorreo()`, cambiá `PONER_UN_CORREO_DE_PRUEBA` por tu correo.
+1. En `probarCorreo()` el correo ya está puesto: `juanfelpeto@abc.gob.ar`.
 2. Elegí la función **probarCorreo** y tocá **Ejecutar**.
 3. Google pide permisos:
    - **Revisar permisos** → elegí tu cuenta.
@@ -83,7 +83,7 @@ En la planilla: **Compartir** y agregá la cuenta del CFP con permiso de **Edito
 
 ## Cosas a tener en cuenta
 
-- **El remitente es tu cuenta.** El correo sale de la cuenta que autorizó el script. El `replyTo` ya apunta al correo del CFP.
+- **El remitente es tu cuenta.** El correo sale de `juanfelpeto@abc.gob.ar`, que es la cuenta que autoriza el script. El `replyTo` también apunta ahí.
 - **Cuota:** una cuenta Gmail común manda unos 100 correos por día. Alcanza para la encuesta.
 - **Spam:** los primeros envíos pueden caer en spam. Asunto simple y sin imágenes pesadas ayuda.
 - **Si cambiás el código:** guardar no alcanza. **Implementar → Administrar implementaciones → lápiz → Nueva versión → Implementar**.

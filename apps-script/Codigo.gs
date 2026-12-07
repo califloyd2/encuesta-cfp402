@@ -10,7 +10,7 @@
 // ====== CONFIGURACIÓN ======
 const SHEET_NAME = 'Respuestas';
 const FROM_NAME  = 'CFP 402 Luján';
-const REPLY_TO   = 'cfp402lujan@gmail.com';
+const REPLY_TO   = 'juanfelpeto@abc.gob.ar';
 const ASUNTO     = '¡Gracias por anotarte! · CFP 402 Luján';
 // ===========================
 
@@ -136,7 +136,7 @@ function json(o) {
 function probarCorreo() {
   enviarAgradecimiento({
     nombre: 'Prueba',
-    email: 'PONER_UN_CORREO_DE_PRUEBA',
+    email: 'juanfelpeto@abc.gob.ar',
     cursos: 'Marketing y venta digital, Barbería y manicuría',
     turno: 'Tarde (13 a 17)'
   });
